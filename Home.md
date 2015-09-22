@@ -11,7 +11,7 @@ En tant qu'utilisateur, je veux pouvoir savoir ce que fait une imprimante à par
 - je vois toutes les imprimantes avec leur nom et leur indicateur d'état respectif
 (états distinguables : éteinte, en cour d'impression, juste allumée, allumée mais filament épuisé)
 
-Questions/réponse
+## Questions/réponses :
 **y en a qui on résolu le problème ?**
 oui, au moins en partie : http://makezine.com/2013/11/27/makerbot-raspberrypi-google-chrome-happymaker/
 
