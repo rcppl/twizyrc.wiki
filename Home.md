@@ -13,14 +13,14 @@ Parcours utilisateur :
 
 Questions/réponse  :
 -1- y en a qui on résolu le problème ?
-- oui, au moins en partie : http://makezine.com/2013/11/27/makerbot-raspberrypi-google-chrome-happymaker/
+oui, au moins en partie : http://makezine.com/2013/11/27/makerbot-raspberrypi-google-chrome-happymaker/
 -2- on peut dialoguer via USB avec l'imprimante pour obtenir de son état ?
-- oui, protocol S3G, dixit https://github.com/aowola/makerbot-status
+oui, protocol S3G, dixit https://github.com/aowola/makerbot-status
 3. il faut un firmware spécifique pour cela ?
-- "firmware capable of serial communication through the USB connector"
+"firmware capable of serial communication through the USB connector"
 4. comment relever l'état de l'imprimante sans dialoguer avec elle ?
-- mettre une webcam devant et publier les images ou le stream video
-- détecter la conso éléctrique globale et en déduire l'état
-- détecter la température de la buse et en déduire l'état
-- détecter le courant de chauffe de la buse et en déduire l'état
-- détecter le bruit émis et en déduire l'état
+mettre une webcam devant et publier les images ou le stream video
+détecter la conso éléctrique globale et en déduire l'état
+détecter la température de la buse et en déduire l'état
+détecter le courant de chauffe de la buse et en déduire l'état
+détecter le bruit émis et en déduire l'état
