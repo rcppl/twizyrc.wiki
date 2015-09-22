@@ -12,14 +12,14 @@ En tant qu'utilisateur, je veux pouvoir savoir ce que fait une imprimante à par
 (états distinguables : éteinte, en cour d'impression, juste allumée, allumée mais filament épuisé)
 
 ## Questions/réponses :
-### y en a qui on résolu le problème ?
+### y en a qui ont résolu le problème ?
 * oui, au moins en partie : http://makezine.com/2013/11/27/makerbot-raspberrypi-google-chrome-happymaker/
 
 ###on peut dialoguer via USB avec l'imprimante pour obtenir de son état ?
 * oui, protocol S3G, dixit https://github.com/aowola/makerbot-status
 
 ### il faut un firmware spécifique pour cela ?
-* "firmware capable of serial communication through the USB connector"
+* a priori, il faut un "firmware capable of serial communication through the USB connector"
 
 ### comment relever l'état de l'imprimante sans dialoguer avec elle ?
 * mettre une webcam devant et publier les images ou le stream video
