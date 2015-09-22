@@ -1,4 +1,4 @@
-Welcome to the communicating makerbot2 project !
+Welcome to the communicating Makerbot Replicator2 project !
 
 Nos imprimantes sont (pour l'instant) isolées du monde et sont totalement muettes.
 Nous, utilisateurs, avons besoin d'être informés de leur état sur nos smartphones/PC, sans avoir à nous déplacer.
