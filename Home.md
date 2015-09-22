@@ -22,8 +22,8 @@ _il faut un firmware spécifique pour cela ?_
 "firmware capable of serial communication through the USB connector"
 
 _comment relever l'état de l'imprimante sans dialoguer avec elle ?_
-mettre une webcam devant et publier les images ou le stream video
-détecter la conso éléctrique globale et en déduire l'état
-détecter la température de la buse et en déduire l'état
-détecter le courant de chauffe de la buse et en déduire l'état
-détecter le bruit émis et en déduire l'état
+-mettre une webcam devant et publier les images ou le stream video
+-détecter la conso éléctrique globale et en déduire l'état
+-détecter la température de la buse et en déduire l'état
+-détecter le courant de chauffe de la buse et en déduire l'état
+-détecter le bruit émis et en déduire l'état
