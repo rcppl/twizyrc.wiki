@@ -10,3 +10,13 @@ Parcours utilisateur :
 - j'ouvre l'appli (ou une page web)
 - je vois toutes les imprimantes avec leur nom et leur indicateur d'état respectif
 (états distinguables : éteinte, en cour d'impression, juste allumée, allumée mais filament épuisé)
+
+Questions/réponse  :
+Q- on peut dialoguer via USB avec l'imprimante pour obtenir de son état ?
+Q- il faut un firmware spécifique pour cela ?
+Q- comment relever l'état de l'imprimante sans dialoguer avec elle ?
+- mettre une webcam devant et publier les images ou le stream video
+- détecter la conso éléctrique globale et en déduire l'état
+- détecter la température de la buse et en déduire l'état
+- détecter le courant de chauffe de la buse et en déduire l'état
+- détecter le bruit émis et en déduire l'état
