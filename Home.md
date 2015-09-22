@@ -12,16 +12,16 @@ Parcours utilisateur :
 (états distinguables : éteinte, en cour d'impression, juste allumée, allumée mais filament épuisé)
 
 Questions/réponse  :
-**_y en a qui on résolu le problème ?_**
+**y en a qui on résolu le problème ?**
 oui, au moins en partie : http://makezine.com/2013/11/27/makerbot-raspberrypi-google-chrome-happymaker/
 
-_on peut dialoguer via USB avec l'imprimante pour obtenir de son état ?_
+**on peut dialoguer via USB avec l'imprimante pour obtenir de son état ?**
 oui, protocol S3G, dixit https://github.com/aowola/makerbot-status
 
-_il faut un firmware spécifique pour cela ?_
+**il faut un firmware spécifique pour cela ?**
 "firmware capable of serial communication through the USB connector"
 
-_comment relever l'état de l'imprimante sans dialoguer avec elle ?_
+**comment relever l'état de l'imprimante sans dialoguer avec elle ?**
 * mettre une webcam devant et publier les images ou le stream video
 * détecter la conso éléctrique globale et en déduire l'état
 * détecter la température de la buse et en déduire l'état
