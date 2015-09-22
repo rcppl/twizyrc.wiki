@@ -1,9 +1,12 @@
-Welcome to the twizyrc wiki!
+Welcome to the communicating makerbot2 project !
 
-Prochain point Twizy RC :
+Nos imprimantes sont (pour l'instant) isolées du monde et sont totalement muettes.
+Nous, utilisateurs, avons besoin d'être informés de leur état sur nos smartphones/PC, sans avoir à nous déplacer.
 
-<ul><li>Mercredi 26 16h30 16h45 : revue point d’avancement avant le présentation de 2ieme Bidouille Camp Siege DIY</li>
-<li>Vendredi 28 16h30 17h30 : On abordera la numérisation 3D de l’enjoliveur d’entrée de porte (Catia) et du siège (Rhino).</li>
-</ul>
+Cas d'usage n°1:
+En tant qu'utilisateur, je veux pouvoir savoir ce que fait une imprimante à partir de mon smartphone
 
-Je vous proposerais bien de lancer une petit serie d’impression de plot de chantier que nous utiliserons pour la Twizy CUP. Ainsi  on pourrait  apprendre à les dessiner sous Catia ou sketchup ou rhino.
+Parcours utilisateur :
+- j'ouvre l'appli (ou une page web)
+- je vois toutes les imprimantes avec leur nom et leur indicateur d'état respectif
+(états distinguables : éteinte, en cour d'impression, juste allumée, allumée mais filament épuisé)
