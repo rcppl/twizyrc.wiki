@@ -1,4 +1,4 @@
 * reproduire la solution de Jason George ([celle-ci](http://makezine.com/2013/11/27/makerbot-raspberrypi-google-chrome-happymaker/)) chez nous au moins pour sa partie Replicator et Rpi
 
 * tester une version "Intranet" en utilisant la solution ([OctoPrint](http://octoprint.org))
-![XXX](replica2.1.svg)
+![XXX](https://github.com/rcppl/twizyrc/replica2.1.svg)
