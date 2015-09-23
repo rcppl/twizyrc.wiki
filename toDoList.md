@@ -5,4 +5,4 @@
 [Schéma d'archi](https://github.com/rcppl/twizyrc/raw/master/replica2.1.svg)
 
 [repo git d'octoprint](https://github.com/foosel/OctoPrint)
-Gros avantage d'octoprint : ca pilote et monitore aussi les Ultimaker !!
+<p>Gros avantage d'octoprint : ca pilote et monitore aussi les Ultimaker !!</p>
