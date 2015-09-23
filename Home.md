@@ -17,6 +17,7 @@ En tant qu'utilisateur, je veux pouvoir savoir ce que fait une imprimante à par
 
 ###on peut dialoguer via USB avec l'imprimante pour obtenir de son état ?
 * oui, protocol S3G, dixit https://github.com/aowola/makerbot-status
+[en savoir +](https://github.com/rcppl/twizyrc/wiki/Solution-n%C2%B01-:-causer-en-S3G-via-USB)
 
 ### il faut un firmware spécifique pour cela ?
 * a priori, il faut un "firmware capable of serial communication through the USB connector"
