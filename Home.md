@@ -16,7 +16,7 @@ En tant qu'utilisateur, je veux pouvoir savoir ce que fait une imprimante à par
 * oui, au moins en partie : http://makezine.com/2013/11/27/makerbot-raspberrypi-google-chrome-happymaker/
 
 ###on peut dialoguer via USB avec l'imprimante pour obtenir de son état ?
-* oui, en utilisant le protocol S3G [en savoir +](https://github.com/rcppl/twizyrc/wiki/Solution-n%C2%B01-:-causer-en-S3G-via-USB)
+* oui, en utilisant le protocol S3G [en savoir +](parler-en-S3G-sur-USB)
 
 ### il faut un firmware spécifique pour cela ?
 * a priori, il faut un "firmware capable of serial communication through the USB connector"
