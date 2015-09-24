@@ -12,4 +12,5 @@ appliquer ce [tuto](https://github.com/guysoft/OctoPi)
 * sudo dpkg-reconfigure keyboard-configuration
 choisir 'generic 105 key (intl)' , puis 'other', 'french', 'french', 'menu key', 'no compose','ctrl alt back =  kill X'
 * sudo reboot
+* sudo rasp-config
 
