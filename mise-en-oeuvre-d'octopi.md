@@ -1,5 +1,5 @@
 appliquer ce [tuto](https://github.com/guysoft/OctoPi) à notre propre notre cas,
-* prendre une carte SDHC 4G au lab,
+* prendre une carte µSDHC d'au moins 4G,
 * la vider
 * télécharger à partir de [là](http://docstech.net/OctoPiMirror/) le zip de la 0.11 qui fait 1.1GO
 * unziper ce fichier sous linux pour en extraire le fichier .img
