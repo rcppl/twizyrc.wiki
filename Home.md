@@ -28,5 +28,5 @@ En tant qu'utilisateur, je veux pouvoir savoir ce que fait une imprimante à par
 * détecter le courant de chauffe de la buse et en déduire l'état
 * détecter le bruit émis et en déduire l'état
 
-### To Do List
+### TODO List
 [sur cette page](https://github.com/rcppl/twizyrc/wiki/toDoList)
