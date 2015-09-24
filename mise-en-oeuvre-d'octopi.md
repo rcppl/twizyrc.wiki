@@ -12,5 +12,5 @@ appliquer ce [tuto](https://github.com/guysoft/OctoPi)
 * sudo dpkg-reconfigure keyboard-configuration
 choisir 'generic 105 key (intl)' , puis 'other', 'french', 'french', 'menu key', 'no compose','ctrl alt back =  kill X'
 * sudo reboot
-* sudo rasp-config
+* sudo rasp-config : 'expand FS', add locales 'fr_FR.UTF-8 UTF-8', select it as default, 'finish', 'reboot'
 
