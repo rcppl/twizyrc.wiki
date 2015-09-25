@@ -2,6 +2,10 @@
 
 **C'est fait**, mais avec une version 0.11 d'OCtopi qui ne permet pas en l'état de converser via USB avec une Replicator2. Par contre, ca cause bien avec une Ultimaker2.
 
+* refaire une Octopi en v0.12 et finir de la render compatible avec les Replicator2.
+
+**En cours***
+
 * tester une version "Intranet" en utilisant la solution [OctoPrint](http://octoprint.org)
 
 [Schéma d'archi](https://github.com/rcppl/twizyrc/raw/master/replica2.1.svg)
