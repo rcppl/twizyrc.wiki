@@ -4,7 +4,7 @@
 
 * refaire une Octopi en v0.12 et finir de la render compatible avec les Replicator2.
 
-**En cours***
+**C'est en cours**
 
 * tester une version "Intranet" en utilisant la solution [OctoPrint](http://octoprint.org)
 
