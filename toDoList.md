@@ -1,5 +1,7 @@
 * reproduire la solution de Jason George ([celle-ci](http://makezine.com/2013/11/27/makerbot-raspberrypi-google-chrome-happymaker/)) chez nous au moins pour sa partie Replicator et Rpi ([ca se passe là](https://github.com/rcppl/twizyrc/wiki/mise-en-oeuvre-d'octopi))
 
+C'est fait, mais avec une version 0.11 d'OCtopi qui ne permet pas en l'état de converser via USB avec une Replicator2. Par contre, ca cause bien avec une Ultimaker2.
+
 * tester une version "Intranet" en utilisant la solution [OctoPrint](http://octoprint.org)
 
 [Schéma d'archi](https://github.com/rcppl/twizyrc/raw/master/replica2.1.svg)
