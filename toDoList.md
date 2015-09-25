@@ -2,9 +2,11 @@
 
 **C'est fait**, mais avec une version 0.11 d'OCtopi qui ne permet pas en l'état de converser via USB avec une Replicator2. Par contre, ca cause bien avec une Ultimaker2.
 
-* refaire une Octopi en v0.12 et finir de la render compatible avec les Replicator2.
+* refaire une Octopi en v0.12 et finir de la rendre compatible avec les Replicator2.
 
 **C'est fait** mais quand on branche le cable USB sur une Replicator2 entrain d'imprimer, ca fige l'impression et ca ne motre pas grand chose à part la temperature de buse sur Octoprint. quand on branche le cable USB sur une Ultimaker2 entrain d'imprimer, ca fige aussi l'impression (too bad!).
+
+* comprendre que fait réellement le bout entre la Rpi causant en S3G et les makerbot (plugin GPX).
 
 * tester une version "Intranet" en utilisant la solution [OctoPrint](http://octoprint.org)
 
