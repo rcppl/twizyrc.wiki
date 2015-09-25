@@ -6,7 +6,7 @@
 
 **C'est fait** mais quand on branche le cable USB sur une Replicator2 entrain d'imprimer, ca fige l'impression et ca ne motre pas grand chose à part la temperature de buse sur Octoprint. quand on branche le cable USB sur une Ultimaker2 entrain d'imprimer, ca fige aussi l'impression (too bad!).
 
-* comprendre que fait réellement le bout entre la Rpi causant en S3G et les makerbot (plugin GPX).
+* comprendre ce que fait réellement le bout de code (plugin GPX) permet à Octoprint (qui cause que en S3G) de piloter les Replicator2 qui causent pas nativement S3G.
 
 * tester une version "Intranet" en utilisant la solution [OctoPrint](http://octoprint.org)
 
