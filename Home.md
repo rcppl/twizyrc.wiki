@@ -19,8 +19,8 @@ En tant qu'utilisateur, je veux pouvoir savoir ce que fait une imprimante à par
 * oui, en utilisant le protocol S3G [en savoir +](parler-en-S3G-sur-USB)
 
 ### il faut un firmware spécifique pour cela ?
-* a priori, il faut un "firmware capable of serial communication through the USB connector"
-La version de firmware sur nos Ultimaker semble ok car Octopi arrive à causer avec l'imprimante. Pour ce qui est des Replicator, on est en 7.6 et Octopi arrive aussi à causer avec (via le plugin GPX, cf TODO List plus bas)
+* a priori, il faut un "firmware capable of serial communication through the USB connector"; 
+La version de firmware sur nos Ultimaker semble ok car Octopi arrive à causer avec l'imprimante; Pour ce qui est des Replicator, on est en 7.6 et Octopi arrive aussi à causer avec (via le plugin GPX, cf TODO List plus bas); donc on n'a pas à chercher de firmwares autres que ceux qui sont déjà en place !
 
 ### comment relever l'état de l'imprimante sans dialoguer avec elle ?
 * mettre une webcam devant et publier les images ou le stream video
