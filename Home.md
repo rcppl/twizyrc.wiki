@@ -29,5 +29,5 @@ La version de firmware sur nos Ultimaker semble ok car Octopi arrive à causer a
 * détecter le courant de chauffe de la buse et en déduire l'état
 * détecter le bruit émis et en déduire l'état
 
-### TODO List
+### TODO List et état d'avancement de notre propre chantier
 [sur cette page](https://github.com/rcppl/twizyrc/wiki/toDoList)
